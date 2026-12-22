@@ -150,4 +150,4 @@ bioeq validate --output validation_report.json
 
 ## License
 
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+Code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
