@@ -150,4 +150,4 @@ bioeq validate --output validation_report.json
 
 ## License
 
-Code: [MIT + NO CLAUDE (MITNC-1.0)](LICENSE).
+Code: [MIT + No Capture (MITNC-1.1)](LICENSE).
